@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Semantic-Layer-Business-Ontology/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Semantic-Layer-Business-Ontology?style=social" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Semantic-Layer-Business-Ontology/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Semantic-Layer-Business-Ontology?style=social" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -58,93 +58,93 @@ Sorted by **Company Size (Valuation / Revenue)** descending:
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by **GitHub Stars** descending:
+Sorted by **GitHub_Stars** descending:
 
-- **[Microsoft GraphRAG (`microsoft/graphrag`)](https://github.com/microsoft/graphrag)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/graphrag?style=social&color=white)](https://github.com/microsoft/graphrag/stargazers)  
+- **[Microsoft GraphRAG (`microsoft/graphrag`)](https://github.com/microsoft/graphrag)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/graphrag?style=social&color=white)](https://github.com/microsoft/graphrag/stargazers)  
   Modular graph-based Retrieval-Augmented Generation (RAG) system extracting structured knowledge graphs and entity ontologies from unstructured text for LLM reasoning.
 
-- **[Cognee (`topoteretes/cognee`)](https://github.com/topoteretes/cognee)** [![GitHub stars](https://img.shields.io/github/stars/topoteretes/cognee?style=social&color=white)](https://github.com/topoteretes/cognee/stargazers)  
+- **[Cognee (`topoteretes/cognee`)](https://github.com/topoteretes/cognee)** [![GitHub_Stars](https://img.shields.io/github/stars/topoteretes/cognee?style=social&color=white)](https://github.com/topoteretes/cognee/stargazers)  
   Open-source AI memory and knowledge-graph framework transforming unstructured documents and structured schemas into semantic ontologies for LLM agents.
 
-- **[Graphiti (`getzep/graphiti`)](https://github.com/getzep/graphiti)** [![GitHub stars](https://img.shields.io/github/stars/getzep/graphiti?style=social&color=white)](https://github.com/getzep/graphiti/stargazers)  
+- **[Graphiti (`getzep/graphiti`)](https://github.com/getzep/graphiti)** [![GitHub_Stars](https://img.shields.io/github/stars/getzep/graphiti?style=social&color=white)](https://github.com/getzep/graphiti/stargazers)  
   Open-source framework for building real-time, temporally aware knowledge graphs and dynamic entity ontologies tailored for AI agents.
 
-- **[Vanna (`vanna-ai/vanna`)](https://github.com/vanna-ai/vanna)** [![GitHub stars](https://img.shields.io/github/stars/vanna-ai/vanna?style=social&color=white)](https://github.com/vanna-ai/vanna/stargazers)  
+- **[Vanna (`vanna-ai/vanna`)](https://github.com/vanna-ai/vanna)** [![GitHub_Stars](https://img.shields.io/github/stars/vanna-ai/vanna?style=social&color=white)](https://github.com/vanna-ai/vanna/stargazers)  
   Open-source Python RAG framework for Text-to-SQL that indexes database DDL schemas, business terminology, and golden SQL queries to generate accurate enterprise SQL.
 
-- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub_Stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
   Leading open-source universal semantic layer and headless BI API exposing governed data models and metrics over PostgreSQL-wire SQL, REST, GraphQL, and AI endpoints.
 
-- **[Wren AI (`Canner/WrenAI`)](https://github.com/Canner/WrenAI)** [![GitHub stars](https://img.shields.io/github/stars/Canner/WrenAI?style=social&color=white)](https://github.com/Canner/WrenAI/stargazers)  
+- **[Wren AI (`Canner/WrenAI`)](https://github.com/Canner/WrenAI)** [![GitHub_Stars](https://img.shields.io/github/stars/Canner/WrenAI?style=social&color=white)](https://github.com/Canner/WrenAI/stargazers)  
   Open-source GenBI and semantic engine introducing Modeling Definition Language (MDL) to ground LLMs in business ontology, relationships, and metrics for accurate Text-to-SQL.
 
-- **[Neo4j Community Edition (`neo4j/neo4j`)](https://github.com/neo4j/neo4j)** [![GitHub stars](https://img.shields.io/github/stars/neo4j/neo4j?style=social&color=white)](https://github.com/neo4j/neo4j/stargazers)  
+- **[Neo4j Community Edition (`neo4j/neo4j`)](https://github.com/neo4j/neo4j)** [![GitHub_Stars](https://img.shields.io/github/stars/neo4j/neo4j?style=social&color=white)](https://github.com/neo4j/neo4j/stargazers)  
   Industry-standard open-source property graph database widely used to model enterprise business ontologies, entity links, and GraphRAG knowledge graphs.
 
-- **[OpenMetadata (`open-metadata/OpenMetadata`)](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+- **[OpenMetadata (`open-metadata/OpenMetadata`)](https://github.com/open-metadata/OpenMetadata)** [![GitHub_Stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
   Unified open-source metadata, business glossary, and data governance platform built on JSON Schemas to standardize entity definitions, lineage, and data quality.
 
-- **[dbt Core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+- **[dbt Core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub_Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
   Foundational analytics engineering framework enabling teams to codify canonical business entities, standardized dimensions, and documented data contracts in SQL and YAML.
 
-- **[DataHub (`datahub-project/datahub`)](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
+- **[DataHub (`datahub-project/datahub`)](https://github.com/datahub-project/datahub)** [![GitHub_Stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
   Extensible open-source metadata and ontology platform (originally from LinkedIn) supporting hierarchical business glossaries, domain modeling, and fine-grained lineage.
 
-- **[Lightdash (`lightdash/lightdash`)](https://github.com/lightdash/lightdash)** [![GitHub stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
+- **[Lightdash (`lightdash/lightdash`)](https://github.com/lightdash/lightdash)** [![GitHub_Stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
   Open-source Looker alternative built natively on dbt that turns dbt models, dimensions, and metrics into a governed semantic exploration layer.
 
-- **[Apache Calcite (`apache/calcite`)](https://github.com/apache/calcite)** [![GitHub stars](https://img.shields.io/github/stars/apache/calcite?style=social&color=white)](https://github.com/apache/calcite/stargazers)  
+- **[Apache Calcite (`apache/calcite`)](https://github.com/apache/calcite)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/calcite?style=social&color=white)](https://github.com/apache/calcite/stargazers)  
   Dynamic SQL parser and query optimizer framework used to build custom federated semantic layers across data engines.
 
-- **[Apache AGE (`apache/age`)](https://github.com/apache/age)** [![GitHub stars](https://img.shields.io/github/stars/apache/age?style=social&color=white)](https://github.com/apache/age/stargazers)  
+- **[Apache AGE (`apache/age`)](https://github.com/apache/age)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/age?style=social&color=white)](https://github.com/apache/age/stargazers)  
   Open-source PostgreSQL extension bringing openCypher property graph querying and ontology relationship modeling directly into standard relational Postgres databases.
 
-- **[Amundsen (`amundsen-io/amundsen`)](https://github.com/amundsen-io/amundsen)** [![GitHub stars](https://img.shields.io/github/stars/amundsen-io/amundsen?style=social&color=white)](https://github.com/amundsen-io/amundsen/stargazers)  
+- **[Amundsen (`amundsen-io/amundsen`)](https://github.com/amundsen-io/amundsen)** [![GitHub_Stars](https://img.shields.io/github/stars/amundsen-io/amundsen?style=social&color=white)](https://github.com/amundsen-io/amundsen/stargazers)  
   Open-source data discovery and metadata engine (originally from Lyft) indexing tables, business descriptions, owners, and usage popularity via graph backends.
 
-- **[TypeDB (`typedb/typedb`)](https://github.com/typedb/typedb)** [![GitHub stars](https://img.shields.io/github/stars/typedb/typedb?style=social&color=white)](https://github.com/typedb/typedb/stargazers)  
+- **[TypeDB (`typedb/typedb`)](https://github.com/typedb/typedb)** [![GitHub_Stars](https://img.shields.io/github/stars/typedb/typedb?style=social&color=white)](https://github.com/typedb/typedb/stargazers)  
   Open-source polymorphic database with an expressive conceptual type system (entities, relations, attributes) and automated rule-based reasoning for complex domain ontologies.
 
-- **[Kuzu (`kuzudb/kuzu`)](https://github.com/kuzudb/kuzu)** [![GitHub stars](https://img.shields.io/github/stars/kuzudb/kuzu?style=social&color=white)](https://github.com/kuzudb/kuzu/stargazers)  
+- **[Kuzu (`kuzudb/kuzu`)](https://github.com/kuzudb/kuzu)** [![GitHub_Stars](https://img.shields.io/github/stars/kuzudb/kuzu?style=social&color=white)](https://github.com/kuzudb/kuzu/stargazers)  
   Embeddable, high-performance property graph database management system built for query speed, scalability, and GraphRAG ontology workloads.
 
-- **[TerminusDB (`terminusdb/terminusdb`)](https://github.com/terminusdb/terminusdb)** [![GitHub stars](https://img.shields.io/github/stars/terminusdb/terminusdb?style=social&color=white)](https://github.com/terminusdb/terminusdb/stargazers)  
+- **[TerminusDB (`terminusdb/terminusdb`)](https://github.com/terminusdb/terminusdb)** [![GitHub_Stars](https://img.shields.io/github/stars/terminusdb/terminusdb?style=social&color=white)](https://github.com/terminusdb/terminusdb/stargazers)  
   Open-source document-oriented knowledge graph database featuring Git-like branching, merging, time travel, and strict JSON/OWL schema ontology enforcement.
 
-- **[Apache Gravitino (`apache/gravitino`)](https://github.com/apache/gravitino)** [![GitHub stars](https://img.shields.io/github/stars/apache/gravitino?style=social&color=white)](https://github.com/apache/gravitino/stargazers)  
+- **[Apache Gravitino (`apache/gravitino`)](https://github.com/apache/gravitino)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/gravitino?style=social&color=white)](https://github.com/apache/gravitino/stargazers)  
   High-performance, geo-distributed, and federated metadata lakehouse catalog managing unified metadata and semantic governance across multi-cloud engines.
 
-- **[Malloy (`malloydata/malloy`)](https://github.com/malloydata/malloy)** [![GitHub stars](https://img.shields.io/github/stars/malloydata/malloy?style=social&color=white)](https://github.com/malloydata/malloy/stargazers)  
+- **[Malloy (`malloydata/malloy`)](https://github.com/malloydata/malloy)** [![GitHub_Stars](https://img.shields.io/github/stars/malloydata/malloy?style=social&color=white)](https://github.com/malloydata/malloy/stargazers)  
   Experimental semantic modeling and query language for describing data relationships, reusable metrics, and analytical logic compiled to SQL.
 
-- **[RDFLib (`RDFLib/rdflib`)](https://github.com/RDFLib/rdflib)** [![GitHub stars](https://img.shields.io/github/stars/RDFLib/rdflib?style=social&color=white)](https://github.com/RDFLib/rdflib/stargazers)  
+- **[RDFLib (`RDFLib/rdflib`)](https://github.com/RDFLib/rdflib)** [![GitHub_Stars](https://img.shields.io/github/stars/RDFLib/rdflib?style=social&color=white)](https://github.com/RDFLib/rdflib/stargazers)  
   Standard open-source Python library for working with RDF graphs, OWL ontologies, SHACL validation, and SPARQL queries.
 
-- **[Apache Atlas (`apache/atlas`)](https://github.com/apache/atlas)** [![GitHub stars](https://img.shields.io/github/stars/apache/atlas?style=social&color=white)](https://github.com/apache/atlas/stargazers)  
+- **[Apache Atlas (`apache/atlas`)](https://github.com/apache/atlas)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/atlas?style=social&color=white)](https://github.com/apache/atlas/stargazers)  
   Scalable open-source metadata management and governance framework providing extensible type-systems and business classification ontologies for enterprise data lakes.
 
-- **[Oxigraph (`oxigraph/oxigraph`)](https://github.com/oxigraph/oxigraph)** [![GitHub stars](https://img.shields.io/github/stars/oxigraph/oxigraph?style=social&color=white)](https://github.com/oxigraph/oxigraph/stargazers)  
+- **[Oxigraph (`oxigraph/oxigraph`)](https://github.com/oxigraph/oxigraph)** [![GitHub_Stars](https://img.shields.io/github/stars/oxigraph/oxigraph?style=social&color=white)](https://github.com/oxigraph/oxigraph/stargazers)  
   Fast, lightweight graph database written in Rust implementing SPARQL 1.1 and RDF standards for enterprise knowledge graphs.
 
-- **[MetricFlow (`dbt-labs/metricflow`)](https://github.com/dbt-labs/metricflow)** [![GitHub stars](https://img.shields.io/github/stars/dbt-labs/metricflow?style=social&color=white)](https://github.com/dbt-labs/metricflow/stargazers)  
+- **[MetricFlow (`dbt-labs/metricflow`)](https://github.com/dbt-labs/metricflow)** [![GitHub_Stars](https://img.shields.io/github/stars/dbt-labs/metricflow?style=social&color=white)](https://github.com/dbt-labs/metricflow/stargazers)  
   Open-source metrics engine developed by dbt Labs that compiles declarative YAML semantic models and metrics into optimized SQL queries across data warehouses.
 
-- **[Protégé (`protegeproject/protege`)](https://github.com/protegeproject/protege)** [![GitHub stars](https://img.shields.io/github/stars/protegeproject/protege?style=social&color=white)](https://github.com/protegeproject/protege/stargazers)  
+- **[Protégé (`protegeproject/protege`)](https://github.com/protegeproject/protege)** [![GitHub_Stars](https://img.shields.io/github/stars/protegeproject/protege?style=social&color=white)](https://github.com/protegeproject/protege/stargazers)  
   Stanford's flagship open-source ontology editor and knowledge-base framework for designing formal OWL 2 business ontologies and class hierarchies.
 
-- **[Apache Jena (`apache/jena`)](https://github.com/apache/jena)** [![GitHub stars](https://img.shields.io/github/stars/apache/jena?style=social&color=white)](https://github.com/apache/jena/stargazers)  
+- **[Apache Jena (`apache/jena`)](https://github.com/apache/jena)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/jena?style=social&color=white)](https://github.com/apache/jena/stargazers)  
   Comprehensive open-source Java framework for building Semantic Web, Linked Data, and OWL/RDF enterprise ontology applications with SPARQL query engines (Fuseki).
 
-- **[Ontop (`ontop/ontop`)](https://github.com/ontop/ontop)** [![GitHub stars](https://img.shields.io/github/stars/ontop/ontop?style=social&color=white)](https://github.com/ontop/ontop/stargazers)  
+- **[Ontop (`ontop/ontop`)](https://github.com/ontop/ontop)** [![GitHub_Stars](https://img.shields.io/github/stars/ontop/ontop?style=social&color=white)](https://github.com/ontop/ontop/stargazers)  
   Open-source Virtual Knowledge Graph (VKG) system exposing relational SQL databases as SPARQL-queryable RDF ontologies via R2RML mappings without data duplication.
 
-- **[LinkML (`linkml/linkml`)](https://github.com/linkml/linkml)** [![GitHub stars](https://img.shields.io/github/stars/linkml/linkml?style=social&color=white)](https://github.com/linkml/linkml/stargazers)  
+- **[LinkML (`linkml/linkml`)](https://github.com/linkml/linkml)** [![GitHub_Stars](https://img.shields.io/github/stars/linkml/linkml?style=social&color=white)](https://github.com/linkml/linkml/stargazers)  
   Flexible open-source Linked Data Modeling Language compiling YAML ontologies into JSON Schema, SQL DDL, Python, and OWL/RDF.
 
-- **[Eclipse RDF4J (`eclipse-rdf4j/rdf4j`)](https://github.com/eclipse-rdf4j/rdf4j)** [![GitHub stars](https://img.shields.io/github/stars/eclipse-rdf4j/rdf4j?style=social&color=white)](https://github.com/eclipse-rdf4j/rdf4j/stargazers)  
+- **[Eclipse RDF4J (`eclipse-rdf4j/rdf4j`)](https://github.com/eclipse-rdf4j/rdf4j)** [![GitHub_Stars](https://img.shields.io/github/stars/eclipse-rdf4j/rdf4j?style=social&color=white)](https://github.com/eclipse-rdf4j/rdf4j/stargazers)  
   Modular open-source Java framework for parsing, storing, inferencing, and querying RDF knowledge graphs and formal RDFS/OWL ontologies.
 
-- **[Biolink Model (`biolink/biolink-model`)](https://github.com/biolink/biolink-model)** [![GitHub stars](https://img.shields.io/github/stars/biolink/biolink-model?style=social&color=white)](https://github.com/biolink/biolink-model/stargazers)  
+- **[Biolink Model (`biolink/biolink-model`)](https://github.com/biolink/biolink-model)** [![GitHub_Stars](https://img.shields.io/github/stars/biolink/biolink-model?style=social&color=white)](https://github.com/biolink/biolink-model/stargazers)  
   Exemplary open-source upper-level domain ontology schema demonstrating standardized entity and relationship modeling.
 
 **Frameworks for building custom systems**: Combine **dbt Core + Cube** (governed SQL transformations & universal headless metrics API), **OpenMetadata** or **DataHub** (enterprise business glossary, entity catalog & lineage), **Neo4j** or **Ontop** (property graph & virtual SQL-to-RDF ontology engine), and **Wren AI** (ontology-grounded Text-to-SQL for business users) for a complete open-source Semantic Layer & Business Ontology stack.
